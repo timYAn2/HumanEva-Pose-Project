@@ -1,0 +1,67 @@
+{
+  "start_utc": "2026-12-12T17:13:03.497091+00:00",
+  "command": "matrix.py runs/pilot-s2-walking1-c1 runs/matrix-s2-walking1-c1",
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "settings": {
+    "clip": 2.0,
+    "tiles": 8,
+    "bilateral": [
+      5,
+      15,
+      2
+    ],
+    "lambdas": [
+      0.1,
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0
+    ],
+    "sigma": 0.2,
+    "pyramid_reductions": 4,
+    "cutoff_hz": 6.0,
+    "order": 4,
+    "window": 11,
+    "degree": 2
+  },
+  "inputs": [
+    "original",
+    "clahe",
+    "glcae"
+  ],
+  "outputs": [
+    "raw",
+    "butterworth",
+    "savgol"
+  ],
+  "fps": 60.050682776263166,
+  "model_sha256": "5134a3aad27a58b93da0088d431f366da362b44e3ccfbe3462b3827a839011b1",
+  "alignment_sha256": "c88e879cd531aa67c859ede34411cbe23d8d5072a28db562cb9bcb6a55f4e000",
+  "code": {
+    "extract_s2.py": "d825ccc2fa5d28f9d4bdee1635c24db38a09451e22ff353d6851c98c4a6d68f8",
+    "evidence.py": "73cba85e8ba0cea87ade3fa6fd0b4c53dd56c49bf222f67e01b4a72b91dbc8ae",
+    "baseline.py": "d7029f86c27a77fec7c1d8a09597407ac7605b8bf9f8748bbbb17306b5fb91bd",
+    "test_baseline.py": "8219c43612ae5fb2d1a618c0e34f2a082704c3ffa5144a39bcad1a45d1b96ffd",
+    "matrix.py": "470eef866561f231f9323f529b8fd053a8acef7e2f2e4617678bbbc723ea288b",
+    "scoring.py": "5a7fe73e7513f8cad0fb99c311d6d0fabf163bbd4e7a941bcd9e010cbd1c18b0",
+    "smoke.py": "8f4c59a1f5506c73d4006ab7e8fb00d631ddff9598b47e6c7588c4a75e3b0d93",
+    "reference.py": "1da7d3175dfdbf17d52d5f8debe33d1dd9b4556054ef63915312b189e4753425"
+  },
+  "runtime": "XNNPACK CPU, MediaPipe Pose Landmarker Full 0.10.32, VIDEO, one person, detection/presence/tracking 0.5",
+  "clip": {
+    "dataset": "HumanEva-I humaneva15",
+    "subject": "S2",
+    "action": "Walking",
+    "trial": 1,
+    "split": "Validate",
+    "camera": "C1",
+    "first_frame0": 119,
+    "last_frame0": 418,
+    "width": 640,
+    "height": 480,
+    "role": "pilot"
+  }
+}

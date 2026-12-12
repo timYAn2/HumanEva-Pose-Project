@@ -1,0 +1,17 @@
+.venv/
+private/
+runs/
+__pycache__/
+*.avi
+*.task
+*.mat
+*.c3d
+*.npz
+*.npy
+*.tar
+*.zip
+*.ofs
+*.cal
+*.log
+*.env
+.DS_Store

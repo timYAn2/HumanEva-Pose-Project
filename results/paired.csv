@@ -1,0 +1,10 @@
+input,output,gained,lost,net
+original,raw,0,0,0
+original,butterworth,15,14,1
+original,savgol,15,12,3
+clahe,raw,12,35,-23
+clahe,butterworth,14,28,-14
+clahe,savgol,13,28,-15
+glcae,raw,15,34,-19
+glcae,butterworth,21,31,-10
+glcae,savgol,18,26,-8
